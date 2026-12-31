@@ -1,6 +1,6 @@
 # Páginas dos aplicativos
 
-Política de privacidade, ajuda e exclusão de conta dos aplicativos, publicadas em `https://suite-apps.com.br/<app>/`.
+Política de privacidade e ajuda dos aplicativos, publicadas em `https://suite-apps.com.br/<app>/`.
 
 | Pasta | Aplicativo |
 |---|---|
@@ -17,4 +17,4 @@ Política de privacidade, ajuda e exclusão de conta dos aplicativos, publicadas
 
 Os endereços estão nas fichas das lojas e dentro dos aplicativos já instalados, então não podem mudar.
 
-O Anotadinho e o Horinha têm conta (a cópia de segurança), então têm também a página `apagar-conta`, que a Google Play exige. Ela promete apagar em até 15 dias os pedidos que chegam por e-mail.
+O Anotadinho e o Horinha saem primeiro sem a cópia na nuvem, então as páginas dizem que nada é coletado. As versões com a cópia (com a página `apagar-conta`, que a Google Play exige de apps com conta) estão prontas no commit `c84a643`. Publique-as antes de lançar a atualização que ligar a cópia.
