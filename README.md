@@ -10,6 +10,7 @@ Política de privacidade e ajuda dos aplicativos, publicadas em `https://suite-a
 | `focinho` | Focinho |
 | `anotadinho` | Anotadinho |
 | `horinha` | Horinha |
+| `combinado` | Combinado |
 
 - São arquivos estáticos em `/var/www/paginas-apps/<app>/` no servidor da Suite APPs.
 - A regra do nginx de cada app está em `servidor/nginx-<app>.conf` e faz parte do site `suite-apps.com.br`.
@@ -18,3 +19,5 @@ Política de privacidade e ajuda dos aplicativos, publicadas em `https://suite-a
 Os endereços estão nas fichas das lojas e dentro dos aplicativos já instalados, então não podem mudar.
 
 O Anotadinho e o Horinha saem primeiro sem a cópia na nuvem, então as páginas dizem que nada é coletado. As versões com a cópia (com a página `apagar-conta`, que a Google Play exige de apps com conta) estão prontas no commit `c84a643`. Publique-as antes de lançar a atualização que ligar a cópia.
+
+O Combinado já sai com conta e nuvem, então tem a página `apagar-conta`. O servidor dele fica em Nova York (DigitalOcean) e o código vai pelo Brevo; as cópias diárias duram 14 dias.
